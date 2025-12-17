@@ -1,0 +1,152 @@
+<!-- Declaração do tipo de documento -->
+<!DOCTYPE html>
+<!-- Início do documento HTML, idioma Português do Brasil -->
+<html lang="pt-br">
+
+<head>
+    <!-- Configuração de caracteres -->
+    <meta charset="UTF-8">
+    <!-- Configuração de viewport para responsividade -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título da página -->
+    <title>Gee Store - Login</title>
+    <!-- Link para o arquivo de estilos CSS local -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link para a biblioteca de ícones Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <!-- SEÇÃO DE CABEÇALHO (HEADER) -->
+    <header class="header">
+        <!-- Div que contém o logo, busca e ícones de usuário/carrinho -->
+        <div class="header-top">
+            <!-- Div para o logo -->
+            <div id="logo">
+                <!-- Link para a página inicial -->
+                <a href="index.html">
+                    <!-- Imagem do logo (caminho corrigido) -->
+                    <img src="./img/LOGO-GEE-12-1.svg" alt="Gee Store Logo" width="100">
+                </a>
+            </div>
+            <!-- Campo de busca -->
+            <div class="search-box">
+                <input type="text" placeholder="Buscar">
+            </div>
+            <!-- Ícones de Ação (Carrinho e Usuário) -->
+            <div class="header-icons">
+                <!-- Ícone do carrinho de compras -->
+                <i class="bi bi-cart2"></i>
+                <!-- Link para a página de login/perfil (ativo) -->
+                <a href="login.html" style="color: white; text-decoration: none;">
+                    <!-- Ícone de perfil do usuário -->
+                    <i class="bi bi-person-circle"></i>
+                </a>
+            </div>
+        </div>
+        <!-- Menu de Navegação Principal -->
+        <nav class="header-menu">
+            <!-- Botão/Link para a página inicial -->
+            <a href="index.html" class="btn-menu">início</a>
+            <!-- Botão/Link para a página de produtos -->
+            <a href="produtos.html" class="btn-menu">produtos</a>
+            <!-- Botão/Link para a página de informações -->
+            <a href="info.html" class="btn-menu">info</a>
+        </nav>
+    </header>
+
+    <!-- CONTAINER PRINCIPAL DE LOGIN -->
+    <div class="login-container">
+        <!-- Card de Login -->
+        <div class="login-card">
+            <!-- Cabeçalho do Card -->
+            <div class="login-header">
+                <i class="bi bi-person-circle"></i>
+                <h2>Bem-vindo de volta!</h2>
+                <p>Entre com sua conta para continuar</p>
+            </div>
+
+            <!-- Formulário de Login -->
+            <form class="login-form" action="index.html" method="get">
+                <!-- Grupo de campo: E-mail -->
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                </div>
+
+                <!-- Grupo de campo: Senha -->
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+
+                <!-- Opções (Lembrar e Esqueceu a senha) -->
+                <div class="form-options">
+                    <label>
+                        <input type="checkbox" name="remember">
+                        Lembrar de mim
+                    </label>
+                    <a href="#">Esqueceu a senha?</a>
+                </div>
+
+                <!-- Botão de Envio do Formulário -->
+                <button type="submit" class="btn-login">Entrar</button>
+            </form>
+
+            <!-- Rodapé do Card (Link para Cadastro) -->
+            <div class="login-footer">
+                Não tem uma conta? <a href="#">Cadastre-se</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <!-- Grid de colunas do rodapé -->
+        <div class="footer-grid">
+            <!-- Coluna 1: Roupas -->
+            <div class="footer-column">
+                <i class="bi bi-person-hearts"></i>
+                <strong>roupas</strong>
+                <a href="produtos.html">calças</a>
+                <a href="produtos.html">camisetas</a>
+                <a href="produtos.html">acessórios</a>
+            </div>
+
+            <!-- Coluna 2: Local -->
+            <div class="footer-column">
+                <i class="bi bi-geo-fill"></i>
+                <strong>local</strong>
+                <a href="#">São Paulo</a>
+                <a href="#">França</a>
+                <a href="#">Albânia</a>
+            </div>
+
+            <!-- Coluna 3: Contato -->
+            <div class="footer-column">
+                <i class="bi bi-person-rolodex"></i>
+                <strong>contato</strong>
+                <a href="#">email</a>
+                <a href="#" target="_blank">whatsapp</a>
+                <a href="#">sugestões</a>
+            </div>
+
+            <!-- Coluna 4: Informações -->
+            <div class="footer-column">
+                <i class="bi bi-info-square"></i>
+                <strong>informações</strong>
+                <a href="info.html">quem somos</a>
+                <a href="https://instagram.com" target="_blank">instagram</a>
+                <a href="#">outros links</a>
+            </div>
+        </div>
+        <!-- Logo estilizado no rodapé -->
+        <div class="footer-logo">
+            <div class="footer-logo-text">gee</div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

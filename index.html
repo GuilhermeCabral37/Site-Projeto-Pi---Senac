@@ -1,0 +1,335 @@
+<!-- Declaração do tipo de documento para o navegador -->
+<!DOCTYPE html>
+<!-- Início do documento HTML, definindo o idioma como Português do Brasil -->
+<html lang="pt-br">
+
+<head>
+    <!-- Define a codificação de caracteres para suportar acentuação (padrão UTF-8) -->
+    <meta charset="UTF-8">
+    <!-- Configura a viewport para garantir que o site seja responsivo em diferentes dispositivos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título que aparece na aba do navegador -->
+    <title>Gee Store - Início</title>
+    <!-- Link para o arquivo de estilos CSS local (seu estilo personalizado) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link para a biblioteca de ícones Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Link para o CSS do Bootstrap (framework de design) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!-- SEÇÃO DE CABEÇALHO (HEADER) -->
+    <header class="header">
+        <!-- Div que contém o logo, busca e ícones de usuário/carrinho -->
+        <div class="header-top">
+            <!-- Div para o logo -->
+            <div id="logo">
+                <!-- Link que leva para a página inicial ao clicar no logo -->
+                <a href="index.html">
+                    <!-- Imagem do logo (caminho corrigido) -->
+                    <img src="./img/LOGO-GEE-12-1.svg" alt="Gee Store Logo" width="100">
+                </a>
+            </div>
+            <!-- Campo de busca -->
+            <div class="search-box">
+                <input type="text" placeholder="Buscar">
+            </div>
+            <!-- Ícones de Ação (Carrinho e Usuário) -->
+            <div class="header-icons">
+                <!-- Ícone do carrinho de compras -->
+                <i class="bi bi-cart2"></i>
+                <!-- Link para a página de login/perfil -->
+                <a href="login.html" style="color: white; text-decoration: none;">
+                    <!-- Ícone de perfil do usuário -->
+                    <i class="bi bi-person-circle"></i>
+                </a>
+            </div>
+        </div>
+        <!-- Menu de Navegação Principal -->
+        <nav class="header-menu">
+            <!-- Botão/Link para a página inicial -->
+            <a href="index.html" class="btn-menu">início</a>
+            <!-- Botão/Link para a página de produtos -->
+            <a href="produtos.html" class="btn-menu">produtos</a>
+            <!-- Botão/Link para a página de informações -->
+            <a href="info.html" class="btn-menu">info</a>
+        </nav>
+    </header>
+
+    <!-- CARROSSEL (Componente do Bootstrap) -->
+    <!-- O id 'carouselExampleAutoplaying' é usado pelo JavaScript do Bootstrap -->
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <!-- Container dos slides do carrossel -->
+        <div class="carousel-inner">
+            <!-- Primeiro item do carrossel (ativo por padrão) -->
+            <div class="carousel-item active">
+                <!-- Imagem do slide 1 -->
+                <img src="./img/CARROSSEL-GEECAMISETAS.png" class="d-block w-100" alt="...">
+            </div>
+            <!-- Segundo item do carrossel -->
+            <div class="carousel-item">
+                <!-- Imagem do slide 2 -->
+                <img src="./img/AERODOLPHIN-CARROSSEL.png" class="d-block w-100" alt="...">
+            </div>
+            <!-- Terceiro item do carrossel -->
+            <div class="carousel-item">
+                <!-- Imagem do slide 3 -->
+                <img src="./img/CAMISETAPRETA-GEE.png" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <!-- Botão para slide anterior -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <!-- Ícone de seta para a esquerda -->
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <!-- Texto para leitores de tela -->
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <!-- Botão para próximo slide -->
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <!-- Ícone de seta para a direita -->
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <!-- Texto para leitores de tela -->
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- SEÇÃO DE CABEÇALHO PARA PRODUTOS -->
+    <div class="section-header">
+        <!-- Pill (cápsula) com o título da seção -->
+        <div class="section-pill">CAMISETAS</div>
+        <!-- Botão de filtro -->
+        <button class="filter-btn">filtrar</button>
+    </div>
+
+    <!-- SEÇÃO DE PRODUTOS -->
+    <!-- Div vazia, possivelmente um ponto de âncora ou para futuro JS -->
+    <div id="products-section"></div>
+    <!-- Container principal dos cards de produto -->
+    <div class="products-container">
+        <!-- CARD DE PRODUTO 1: Camiseta Windows XP -->
+        <!-- Link que leva para a página de compra, passando o ID do produto na URL (?produto=windows-xp) -->
+        <a href="compra.html?produto=windows-xp" class="product-card-link">
+            <div class="product-card">
+                <!-- Container da imagem do produto -->
+                <div class="product-image">
+                    <!-- Input de rádio para selecionar a cor branca (marcado como padrão) -->
+                    <input type="radio" name="color-xp-1" id="xp1-branca" checked>
+                    <!-- Input de rádio para selecionar a cor preta -->
+                    <input type="radio" name="color-xp-1" id="xp1-preta">
+
+                    <!-- Imagem da camiseta branca (classe img-branca) -->
+                    <!-- A imagem só é exibida quando o rádio 'xp1-branca' está checado (via CSS) -->
+                    <img src="./img/WINDOWSXPCAMISETA-BRANCA.png" alt="" class="img-branca">
+                    <!-- Imagem da camiseta preta (classe img-preta) -->
+                    <!-- A imagem só é exibida quando o rádio 'xp1-preta' está checado (via CSS) -->
+                    <img src="./img/WINDOWSXPCAMISETA-PRETA.png" alt="" class="img-preta">
+                </div>
+                <!-- Informações do produto -->
+                <div class="product-info">
+                    <div>
+                        <!-- Título do produto -->
+                        <h3>Camiseta Windows XP</h3>
+                        <!-- Descrição curta -->
+                        <p>Camiseta inspirada no sistema operacional Windows XP</p>
+                    </div>
+                    <!-- Rodapé do card (preço e opções de cor) -->
+                    <div class="product-footer">
+                        <!-- Preço -->
+                        <div class="product-price">R$ 100</div>
+                        <!-- Opções de cor -->
+                        <div class="product-colors">
+                            <span>cores</span>
+                            <!-- Label para a cor branca. O 'for' liga este ponto ao input 'xp1-branca' -->
+                            <label for="xp1-branca" class="color-dot white"></label>
+                            <!-- Label para a cor preta. O 'for' liga este ponto ao input 'xp1-preta' -->
+                            <label for="xp1-preta" class="color-dot black"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <!-- CARD DE PRODUTO 2: Camiseta Madobe Nanami -->
+        <a href="compra.html?produto=madobe-nanami" class="product-card-link">
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Inputs de rádio para troca de cor (Madobe Nanami) -->
+                    <input type="radio" name="color-nanami" id="nanami-branca" checked>
+                    <input type="radio" name="color-nanami" id="nanami-preta">
+
+                    <!-- Imagens de cor (branca e preta) -->
+                    <img src="./img/MADOBEMANAMI-BRANCA.png" alt="" class="img-branca">
+                    <img src="./img/MADOBEMANAMI-PRETO.png" alt="" class="img-preta">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Camiseta Madobe Nanami</h3>
+                        <p>Camiseta inspirada na mascote do Windows 7</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 100</div>
+                        <div class="product-colors">
+                            <!-- Labels para troca de cor (Madobe Nanami) -->
+                            <label for="nanami-branca" class="color-dot white"></label>
+                            <label for="nanami-preta" class="color-dot black"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <!-- CARD DE PRODUTO 3: Camiseta Madobe Nanami - Chibi -->
+        <a href="compra.html?produto=nanami-chibi" class="product-card-link">
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Inputs de rádio para troca de cor (Chibi) -->
+                    <input type="radio" name="color-chibi" id="chibi-branca" checked>
+                    <input type="radio" name="color-chibi" id="chibi-preta">
+
+                    <!-- Imagens de cor (branca e preta) -->
+                    <img src="./img/CHIBIMADOBEMANAMI-BRANCA.png" alt="" class="img-branca">
+                    <img src="./img/CHIBIMADOBEMANAMI-PRETO.png" alt="" class="img-preta">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Camiseta Madobe Nanami - Chibi</h3>
+                        <p>Camiseta com arte no chibi da Madobe Nanami versão chibi kawaii</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 100</div>
+                        <div class="product-colors">
+                            <!-- Labels para troca de cor (Chibi) -->
+                            <label for="chibi-branca" class="color-dot white"></label>
+                            <label for="chibi-preta" class="color-dot black"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <!-- CARD DE PRODUTO 4: Camiseta Aero Dolphin -->
+        <a href="compra.html?produto=aero-dolphin" class="product-card-link">
+            <div class="product-card">
+                <div class="product-image">
+                    <!-- Inputs de rádio para troca de cor (Aero Dolphin) -->
+                    <input type="radio" name="dolphin-chibi" id="dolphin-branca" checked>
+                    <input type="radio" name="dolphin-chibi" id="dolphin-preta">
+                    
+                    <!-- Imagens de cor (branca e preta) -->
+                    <img src="./img/AERODOLPHIN-BRANCA.png" alt="" class="img-branca">
+                    <img src="./img/AERODOLPHIN-PRETA.png" alt="" class="img-preta">
+                </div>
+                <div class="product-info">
+                    <div>
+                        <h3>Camiseta Aero Dolphin</h3>
+                        <p>Camiseta com nosso Aero Dolphin direto das telas do Windows 7</p>
+                    </div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 100</div>
+                        <div class="product-colors">
+                            <!-- Labels para troca de cor (Aero Dolphin) -->
+                            <label for="dolphin-branca" class="color-dot white"></label>
+                            <label for="dolphin-preta" class="color-dot black"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <!-- CARD DE SUPORTE (Usando classes do Bootstrap) -->
+    <div class="products-container">
+        <div class="card text-center">
+            <!-- Cabeçalho do card (vazio, apenas para estilização) -->
+            <div class="card-header">
+
+            </div>
+            <!-- Corpo do card -->
+            <div class="card-body">
+                <!-- Título do card -->
+                <h5 class="card-title">Digite seu E-mail aqui</h5>
+                <!-- Texto de descrição -->
+                <p class="card-text">Entre em contato com nosso suporte.</p>
+                <!-- Botão/Link para o suporte via e-mail -->
+                <a href="#" class="btn btn-primary">Suporte</a>
+            </div>
+            <!-- Rodapé do card (vazio, apenas para estilização) -->
+            <div class="card-footer text-body-secondary">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO DE RODAPÉ (FOOTER) -->
+    <!-- Ponto de âncora para navegação interna -->
+    <div id="info-section"></div>
+    <footer class="footer">
+        <!-- Grid de colunas do rodapé -->
+        <div class="footer-grid">
+            <!-- Coluna 1: Roupas -->
+            <div class="footer-column">
+                <!-- Ícone -->
+                <i class="bi bi-person-hearts"></i>
+                <!-- Título da coluna -->
+                <strong>roupas</strong>
+                <!-- Links de navegação -->
+                <a href="produtos.html">calças</a>
+                <a href="produtos.html">camisetas</a>
+                <a href="produtos.html">acessórios</a>
+            </div>
+
+            <!-- Coluna 2: Local -->
+            <div class="footer-column">
+                <!-- Ícone -->
+                <i class="bi bi-geo-fill"></i>
+                <!-- Título da coluna -->
+                <strong>local</strong>
+                <!-- Links de navegação -->
+                <a href="#">São Paulo</a>
+                <a href="#">França</a>
+                <a href="#">Albânia</a>
+            </div>
+
+            <!-- Coluna 3: Contato -->
+            <div class="footer-column">
+                <!-- Ícone -->
+                <i class="bi bi-person-rolodex"></i>
+                <!-- Título da coluna -->
+                <strong>contato</strong>
+                <!-- Links de contato -->
+                <a href="#">email</a>
+                <a href="https://wa.me/5511999999999"">whatsapp</a>
+                <a href="#">sugestões</a>
+            </div>
+
+            <!-- Coluna 4: Informações -->
+            <div class="footer-column">
+                <!-- Ícone -->
+                <i class="bi bi-info-square"></i>
+                <!-- Título da coluna -->
+                <strong>informações</strong>
+                <!-- Links de informação -->
+                <a href="info.html">quem somos</a>
+                <a href="https://instagram.com" target="_blank">instagram</a>
+                <a href="#">outros links</a>
+            </div>
+        </div>
+        <!-- Logo estilizado no rodapé -->
+        <div class="footer-logo">
+            <div class="footer-logo-text">gee</div>
+        </div>
+    </footer>
+
+
+    <!-- Script JavaScript do Bootstrap (necessário para o carrossel e outros componentes) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

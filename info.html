@@ -1,0 +1,196 @@
+<!-- Declaração do tipo de documento -->
+<!DOCTYPE html>
+<!-- Início do documento HTML, idioma Português do Brasil -->
+<html lang="pt-br">
+
+<head>
+    <!-- Configuração de caracteres -->
+    <meta charset="UTF-8">
+    <!-- Configuração de viewport para responsividade -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título da página -->
+    <title>Gee Store - Informações</title>
+    <!-- Link para o arquivo de estilos CSS local -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link para a biblioteca de ícones Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <!-- SEÇÃO DE CABEÇALHO (HEADER) -->
+    <header class="header">
+        <!-- Div que contém o logo, busca e ícones de usuário/carrinho -->
+        <div class="header-top">
+            <!-- Div para o logo -->
+            <div id="logo">
+                <!-- Link para a página inicial -->
+                <a href="index.html">
+                    <!-- Imagem do logo (caminho corrigido) -->
+                    <img src="./img/LOGO-GEE-12-1.svg" alt="Gee Store Logo" width="100">
+                </a>
+            </div>
+            <!-- Campo de busca -->
+            <div class="search-box">
+                <input type="text" placeholder="Buscar">
+            </div>
+            <!-- Ícones de Ação (Carrinho e Usuário) -->
+            <div class="header-icons">
+                <!-- Ícone do carrinho de compras -->
+                <i class="bi bi-cart2"></i>
+                <!-- Link para a página de login/perfil -->
+                <a href="login.html" style="color: white; text-decoration: none;">
+                    <!-- Ícone de perfil do usuário -->
+                    <i class="bi bi-person-circle"></i>
+                </a>
+            </div>
+        </div>
+        <!-- Menu de Navegação Principal -->
+        <nav class="header-menu">
+            <!-- Botão/Link para a página inicial -->
+            <a href="index.html" class="btn-menu">início</a>
+            <!-- Botão/Link para a página de produtos -->
+            <a href="produtos.html" class="btn-menu">produtos</a>
+            <!-- Botão/Link para a página de informações (ativo) -->
+            <a href="info.html" class="btn-menu">info</a>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB (Caminho de navegação) -->
+    <div class="breadcrumb-section">
+        <!-- Links de navegação -->
+        <a href="index.html">Início</a> / <span>Informações</span>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL DE INFORMAÇÕES -->
+    <div class="info-container">
+        <!-- CARD 1: Quem Somos -->
+        <div class="info-card">
+            <div class="info-header">
+                <i class="bi bi-info-circle-fill"></i>
+                <h2>Quem Somos</h2>
+            </div>
+            <div class="info-body">
+                <p>A <strong>Gee Store</strong> é uma loja especializada em camisetas com designs inspirados em tecnologia, sistemas operacionais e cultura geek. Nosso objetivo é trazer nostalgia e estilo para quem ama tecnologia.</p>
+                <p>Fundada em 2024, a Gee Store nasceu da paixão por design e tecnologia. Cada produto é cuidadosamente desenvolvido para oferecer qualidade e conforto aos nossos clientes.</p>
+            </div>
+        </div>
+
+        <!-- CARD 2: Entrega e Envio -->
+        <div class="info-card">
+            <div class="info-header">
+                <i class="bi bi-truck"></i>
+                <h2>Entrega e Envio</h2>
+            </div>
+            <div class="info-body">
+                <p>Realizamos entregas para todo o Brasil através dos Correios e transportadoras parceiras. O prazo de entrega varia de acordo com a região:</p>
+                <ul>
+                    <li><strong>Sudeste:</strong> 5 a 10 dias úteis</li>
+                    <li><strong>Sul:</strong> 7 a 12 dias úteis</li>
+                    <li><strong>Centro-Oeste:</strong> 8 a 14 dias úteis</li>
+                    <li><strong>Norte e Nordeste:</strong> 10 a 18 dias úteis</li>
+                </ul>
+                <p>Frete grátis para compras acima de R$ 200,00.</p>
+            </div>
+        </div>
+
+        <!-- CARD 3: Política de Troca -->
+        <div class="info-card">
+            <div class="info-header">
+                <i class="bi bi-shield-check"></i>
+                <h2>Política de Troca</h2>
+            </div>
+            <div class="info-body">
+                <p>Você tem até <strong>30 dias</strong> após o recebimento do produto para solicitar troca ou devolução, desde que o item esteja em perfeitas condições, sem uso e com a etiqueta original.</p>
+                <p>Para solicitar uma troca, entre em contato conosco através do email contato@gee.com ou pelo WhatsApp.</p>
+            </div>
+        </div>
+
+        <!-- CARD 4: Formas de Pagamento -->
+        <div class="info-card">
+            <div class="info-header">
+                <i class="bi bi-credit-card"></i>
+                <h2>Formas de Pagamento</h2>
+            </div>
+            <div class="info-body">
+                <p>Aceitamos as seguintes formas de pagamento:</p>
+                <ul>
+                    <li>Cartão de crédito (Visa, Mastercard, Elo, American Express)</li>
+                    <li>Cartão de débito</li>
+                    <li>PIX (desconto de 5%)</li>
+                    <li>Boleto bancário</li>
+                </ul>
+                <p>Todas as transações são processadas de forma segura através de plataformas certificadas.</p>
+            </div>
+        </div>
+
+        <!-- CARD 5: Contato -->
+        <div class="info-card">
+            <div class="info-header">
+                <i class="bi bi-envelope"></i>
+                <h2>Contato</h2>
+            </div>
+            <div class="info-body">
+                <p>Ficou com alguma dúvida? Entre em contato conosco:</p>
+                <ul>
+                    <!-- Link de email -->
+                    <li><strong>Email:</strong> contato@geestore.com</a></li>
+                    <!-- Link de WhatsApp -->
+                    <li><strong>WhatsApp:</strong>(11) 99999-9999</a></li>
+                    <!-- Link de Instagram -->
+                    <li><strong>Instagram:</strong> @geestore</a></li>
+                </ul>
+                <p>Horário de atendimento: Segunda a Sexta, das 9h às 18h.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <!-- Grid de colunas do rodapé -->
+        <div class="footer-grid">
+            <!-- Coluna 1: Roupas -->
+            <div class="footer-column">
+                <i class="bi bi-person-hearts"></i>
+                <strong>roupas</strong>
+                <a href="produtos.html">calças</a>
+                <a href="produtos.html">camisetas</a>
+                <a href="produtos.html">acessórios</a>
+            </div>
+
+            <!-- Coluna 2: Local -->
+            <div class="footer-column">
+                <i class="bi bi-geo-fill"></i>
+                <strong>local</strong>
+                <a href="#">São Paulo</a>
+                <a href="#">França</a>
+                <a href="#">Albânia</a>
+            </div>
+
+            <!-- Coluna 3: Contato -->
+            <div class="footer-column">
+                <i class="bi bi-person-rolodex"></i>
+                <strong>contato</strong>
+                <a href="#">email</a>
+                <a href="#">whatsapp</a>
+                <a href="#">sugestões</a>
+            </div>
+
+            <!-- Coluna 4: Informações -->
+            <div class="footer-column">
+                <i class="bi bi-info-square"></i>
+                <strong>informações</strong>
+                <a href="info.html">quem somos</a>
+                <a href="https://instagram.com" target="_blank">instagram</a>
+                <a href="#">outros links</a>
+            </div>
+        </div>
+        <!-- Logo estilizado no rodapé -->
+        <div class="footer-logo">
+            <div class="footer-logo-text">gee</div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
